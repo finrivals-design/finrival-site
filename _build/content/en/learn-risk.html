@@ -1,0 +1,69 @@
+          <div class="glance">
+            <div class="glance__item"><b>Volatility is movement</b><span>It measures how much a price swings, up and down.</span></div>
+            <div class="glance__item"><b>Losses are lopsided</b><span>A 50% fall needs a 100% rise to get back.</span></div>
+            <div class="glance__item"><b>Risk is wider than price</b><span>Needing the money at the wrong time is a risk too.</span></div>
+          </div>
+
+          <section>
+            <h2 id="difference">Two words that are often confused</h2>
+            <p><strong>Volatility</strong> describes how much a price moves around. <strong>Risk</strong> is the chance that something happens that actually hurts you. They overlap, but they are not the same. A share that jumps 3% up or down most days is volatile. A share that barely moved for years before the company failed was risky without looking volatile.</p>
+          </section>
+
+          <section>
+            <h2 id="measure">How volatility is measured</h2>
+            <p>The usual measure is the <strong>standard deviation</strong> of daily percentage changes: roughly, how far a typical day is from the average day. Consider five days for two invented stocks:</p>
+            <ul>
+              <li><strong>Calm</strong>: +0.5%, −0.5%, +0.5%, −0.5%, 0%. Standard deviation: 0.5%.</li>
+              <li><strong>Wild</strong>: +4%, −4%, +4%, −4%, 0%. Standard deviation: 4%.</li>
+            </ul>
+            <p>Both have an average daily change of zero, yet holding them would feel completely different. Daily volatility is often multiplied by the square root of 252, the approximate number of US trading days in a year, to give an annual figure. A daily 1% becomes about 16% a year. The shortcut assumes days are independent, and they are not always: calm and turbulent days tend to come in clusters.</p>
+          </section>
+
+          <section>
+            <h2 id="recover">The arithmetic of losses</h2>
+            <p>Percentages do not cancel out. If $1,000 falls 20% it becomes $800, and a 20% rise from there only reaches $960. To recover from a loss you need:</p>
+            <p><strong>Required gain = loss ÷ (1 − loss)</strong></p>
+            <div class="glance">
+              <div class="glance__item"><b><label for="loss-input">Try a loss (%)</label></b><span><input id="loss-input" type="number" min="1" max="99" step="1" value="30" inputmode="numeric" style="width:6rem;padding:.5rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px"></span></div>
+              <div class="glance__item"><b>Gain needed to recover</b><span id="loss-output" role="status">42.9%</span></div>
+            </div>
+            <script>
+              (function () {
+                var input = document.getElementById('loss-input'), output = document.getElementById('loss-output');
+                input.addEventListener('input', function () {
+                  var loss = Number(input.value);
+                  output.textContent = loss > 0 && loss < 100 ? (loss / (100 - loss) * 100).toFixed(1) + '%' : 'Enter a number from 1 to 99';
+                });
+              })();
+            </script>
+            <p>A 10% loss needs 11.1%, a 30% loss 42.9%, a 50% loss 100% and an 80% loss 400%. The deeper the hole, the steeper the climb out of it.</p>
+          </section>
+
+          <section>
+            <h2 id="drawdown">Drawdown: the number people feel</h2>
+            <p>A <strong>drawdown</strong> is the fall from a previous high. A price that goes 100, 130, 91, 120 gained 20% overall, but along the way it dropped 30% from its peak of 130. Anyone who bought near 130, or who needed to sell at 91, lived through a very different investment from the one the start and end points describe.</p>
+            <p>When you see an impressive long-term result, ask for the maximum drawdown next to it.</p>
+          </section>
+
+          <section>
+            <h2 id="kinds">Kinds of risk</h2>
+            <ul>
+              <li><strong>Market risk</strong>: nearly everything falls together. Owning more shares does not remove it.</li>
+              <li><strong>Company risk</strong>: one business runs into trouble. Spreading across unrelated companies reduces it.</li>
+              <li><strong>Liquidity risk</strong>: you cannot sell at a fair price when you want to.</li>
+              <li><strong>Currency risk</strong>: an investment in another currency can rise while its value in yours falls.</li>
+              <li><strong>Time risk</strong>: you need the money before the price has had a chance to recover.</li>
+              <li><strong>Inflation risk</strong>: the number grows but buys less.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 id="diversify">What diversification does, and does not do</h2>
+            <p>Hold one company and a bad year for it is a bad year for you. Hold twenty equally and one collapsing to zero costs 5%. That works only if they have different reasons to fall. Twenty chip makers are twenty names and, in a bad year for chips, one bet.</p>
+          </section>
+
+          <section>
+            <h2 id="try">Try it in Finrival</h2>
+            <p>In the <a href="/terminal/">Web Terminal</a>, compare a large consumer company with a small technology company over one year. For each, find the highest point and the lowest point after it. Work out the drawdown, then the gain it would take to recover.</p>
+            <p>Next: <a href="{{@link:/learn/practice-trading/}}">Practising without real money</a>.</p>
+          </section>

@@ -451,7 +451,7 @@
       "kicker": "Finrival Learn",
       "title": "Learn how markets work",
       "lead": "Short, plain-language guides to the ideas behind every Finrival screen, with real examples and no jargon",
-      "meta": "Free · No sign-up · Updated 14 November 2026"
+      "meta": "Free · No sign-up · Updated 1 December 2026"
     },
     "learn-stock": {
       "metaTitle": "What is a stock? | Finrival Learn",
@@ -484,6 +484,70 @@
       "title": "Top Gainers and Top Decliners",
       "lead": "What the daily lists of biggest movers show, and what they never tell you",
       "meta": "5 min read · Updated 14 November 2026"
+    },
+    "learn-volume": {
+      "metaTitle": "Volume and trading activity | Finrival Learn",
+      "metaDescription": "How to read volume, trading value, relative volume and the bid-ask spread, with worked examples",
+      "kicker": "Finrival Learn · Market",
+      "title": "Volume and trading activity",
+      "lead": "What trading volume counts, and how to tell a busy day from an ordinary one",
+      "meta": "4 min read · Updated 1 December 2026"
+    },
+    "learn-etf": {
+      "metaTitle": "ETFs, explained | Finrival Learn",
+      "metaDescription": "How exchange-traded funds work: holdings, weights, leverage and what a yearly fee really costs",
+      "kicker": "Finrival Learn · Basics",
+      "title": "ETFs, explained",
+      "lead": "What you own when you buy a fund, and why two similar funds can behave differently",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-dividends": {
+      "metaTitle": "Dividends, explained | Finrival Learn",
+      "metaDescription": "Dividend dates, yield, payout ratio and why the share price falls on the ex-dividend date",
+      "kicker": "Finrival Learn · Basics",
+      "title": "Dividends, explained",
+      "lead": "Where the cash comes from, why prices adjust and when a high yield is a warning",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-pe": {
+      "metaTitle": "The P/E ratio | Finrival Learn",
+      "metaDescription": "How the price-to-earnings ratio is calculated, what it implies about growth and where it misleads",
+      "kicker": "Finrival Learn · Companies",
+      "title": "The P/E ratio",
+      "lead": "What the market pays for a dollar of profit, and when the number misleads",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-earnings": {
+      "metaTitle": "How to read an earnings report | Finrival Learn",
+      "metaDescription": "The five lines to find first, a worked example and why good results can make a share fall",
+      "kicker": "Finrival Learn · Companies",
+      "title": "How to read an earnings report",
+      "lead": "Five lines to find first, and why good results can make a share fall",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-risk": {
+      "metaTitle": "Risk and volatility | Finrival Learn",
+      "metaDescription": "Standard deviation, drawdown and the arithmetic of losses, with a recovery calculator",
+      "kicker": "Finrival Learn · Risk",
+      "title": "Risk and volatility",
+      "lead": "How swings are measured, and why losses are harder to undo than they look",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-crypto": {
+      "metaTitle": "Stocks and crypto compared | Finrival Learn",
+      "metaDescription": "Ownership, value, supply, trading hours and protection: how shares and crypto assets differ",
+      "kicker": "Finrival Learn · Basics",
+      "title": "Stocks and crypto compared",
+      "lead": "What you own, where the value comes from and who protects you",
+      "meta": "5 min read · Updated 1 December 2026"
+    },
+    "learn-practice": {
+      "metaTitle": "Practising without real money | Finrival Learn",
+      "metaDescription": "A journal, a 30-day exercise and the limits of practice trading with fictional money",
+      "kicker": "Finrival Learn · Practice",
+      "title": "Practising without real money",
+      "lead": "How to learn from fictional money without fooling yourself",
+      "meta": "5 min read · Updated 1 December 2026"
     }
   },
   "consent": {

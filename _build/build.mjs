@@ -50,12 +50,22 @@ const PAGES = [
   { path: "/learn/market-cap/", template: "legal.html", doc: "learn-marketcap" },
   { path: "/learn/candlestick-charts/", template: "legal.html", doc: "learn-candles" },
   { path: "/learn/gainers-and-decliners/", template: "legal.html", doc: "learn-movers" },
+  // English only: other languages link to the English page
+  { path: "/learn/volume-and-trading-activity/", template: "legal.html", doc: "learn-volume", langs: ["en"] },
+  { path: "/learn/etfs/", template: "legal.html", doc: "learn-etf", langs: ["en"] },
+  { path: "/learn/dividends/", template: "legal.html", doc: "learn-dividends", langs: ["en"] },
+  { path: "/learn/pe-ratio/", template: "legal.html", doc: "learn-pe", langs: ["en"] },
+  { path: "/learn/earnings-reports/", template: "legal.html", doc: "learn-earnings", langs: ["en"] },
+  { path: "/learn/risk-and-volatility/", template: "legal.html", doc: "learn-risk", langs: ["en"] },
+  { path: "/learn/stocks-vs-crypto/", template: "legal.html", doc: "learn-crypto", langs: ["en"] },
+  { path: "/learn/practice-trading/", template: "legal.html", doc: "learn-practice", langs: ["en"] },
   // GitHub Pages serves the root /404.html for missing URLs; it loads /tr/ or /pl/404.html itself
   { path: "/404.html", template: "404.html", noindex: true },
 ];
 
-const localized = new Set(PAGES.map((p) => p.path));
-const urlFor = (lang, path) => (localized.has(path) ? LANGS[lang].prefix + path : path);
+const pageLangs = (page) => page.langs || Object.keys(LANGS);
+const localized = new Map(PAGES.map((p) => [p.path, pageLangs(p)]));
+const urlFor = (lang, path) => (localized.get(path)?.includes(lang) ? LANGS[lang].prefix + path : path);
 
 function lookup(dict, key, lang) {
   const value = key.split(".").reduce((node, part) => (node == null ? node : node[part]), dict);
@@ -70,7 +80,9 @@ function langLinks(path, current, indent) {
   return Object.entries(LANGS)
     .map(([lang, meta]) => {
       const active = lang === current ? ' aria-current="true"' : "";
-      return `${indent}<a href="${urlFor(lang, path)}" hreflang="${lang}" lang="${lang}" data-lang-pick="${lang}"${active}>${meta.name}</a>`;
+      // A page missing in this language switches to that language's Learn page
+      const href = localized.get(path)?.includes(lang) === false ? LANGS[lang].prefix + "/learn/" : urlFor(lang, path);
+      return `${indent}<a href="${href}" hreflang="${lang}" lang="${lang}" data-lang-pick="${lang}"${active}>${meta.name}</a>`;
     });
 }
 
@@ -94,7 +106,7 @@ function render(template, lang, dict, page, content = "") {
     langCode: meta.code,
     langName: meta.name,
     alternates: [
-      ...Object.keys(LANGS).map((l) => `  <link rel="alternate" hreflang="${l}" href="${SITE + urlFor(l, page.path)}">`),
+      ...pageLangs(page).map((l) => `  <link rel="alternate" hreflang="${l}" href="${SITE + urlFor(l, page.path)}">`),
       `  <link rel="alternate" hreflang="x-default" href="${SITE + page.path}">`,
     ].join("\n"),
     // Link previews: one 1200x630 card per language, made from _build/og/card.html
@@ -150,7 +162,7 @@ async function loadTemplate(file) {
 
 for (const page of PAGES) {
   const template = await loadTemplate(page.template);
-  for (const lang of Object.keys(LANGS)) {
+  for (const lang of pageLangs(page)) {
     const content = page.doc ? await readFile(join(here, "content", lang, `${page.doc}.html`), "utf8") : "";
     const html = render(template, lang, dicts[lang], page, content).replace(
       "<!DOCTYPE html>",
@@ -206,6 +218,8 @@ if (existsSync(terminalFile)) {
     const url = `${SITE}/terminal/${p.path ? p.path + "/" : ""}`;
     return [
       `  <title>${p.title}</title>`,
+      // The section pages repeat the same app shell, so search engines index only /terminal/
+      ...(p.path ? [`  <meta name="robots" content="noindex, follow">`] : []),
       `  <meta name="description" content="${esc(p.desc)}">`,
       `  <link rel="canonical" href="${url}">`,
       `  <meta property="og:type" content="website">`,
@@ -254,11 +268,11 @@ const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
   ...PAGES.filter((p) => !p.noindex).flatMap((page) =>
-    Object.keys(LANGS).map((lang) =>
+    pageLangs(page).map((lang) =>
       [
         "  <url>",
         `    <loc>${SITE + urlFor(lang, page.path)}</loc>`,
-        ...Object.keys(LANGS).map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + urlFor(l, page.path)}"/>`),
+        ...pageLangs(page).map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + urlFor(l, page.path)}"/>`),
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE + page.path}"/>`,
         "  </url>",
       ].join("\n")
@@ -266,7 +280,7 @@ const sitemap = [
   ),
   // The Terminal (Finrival web app) is one page per section for every language; it is built
   // from the app repository with `node scripts/build-terminal.cjs` and copied into /terminal/.
-  ...TERMINAL_PAGES.map((p) => `  <url>\n    <loc>${SITE}/terminal/${p.path ? p.path + "/" : ""}</loc>\n  </url>`),
+  ...TERMINAL_PAGES.filter((p) => !p.path).map((p) => `  <url>\n    <loc>${SITE}/terminal/${p.path ? p.path + "/" : ""}</loc>\n  </url>`),
   "</urlset>",
   "",
 ].join("\n");

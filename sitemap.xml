@@ -295,21 +295,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/gainers-and-decliners/"/>
   </url>
   <url>
+    <loc>https://finrival.com/learn/volume-and-trading-activity/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/volume-and-trading-activity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/volume-and-trading-activity/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/etfs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/etfs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/etfs/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/dividends/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/dividends/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/dividends/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/pe-ratio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/pe-ratio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/pe-ratio/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/earnings-reports/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/earnings-reports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/earnings-reports/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/risk-and-volatility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/risk-and-volatility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/risk-and-volatility/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/stocks-vs-crypto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/stocks-vs-crypto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/stocks-vs-crypto/"/>
+  </url>
+  <url>
+    <loc>https://finrival.com/learn/practice-trading/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://finrival.com/learn/practice-trading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://finrival.com/learn/practice-trading/"/>
+  </url>
+  <url>
     <loc>https://finrival.com/terminal/</loc>
-  </url>
-  <url>
-    <loc>https://finrival.com/terminal/compare/</loc>
-  </url>
-  <url>
-    <loc>https://finrival.com/terminal/news/</loc>
-  </url>
-  <url>
-    <loc>https://finrival.com/terminal/learn/</loc>
-  </url>
-  <url>
-    <loc>https://finrival.com/terminal/rival/</loc>
-  </url>
-  <url>
-    <loc>https://finrival.com/terminal/watchlist/</loc>
   </url>
 </urlset>
