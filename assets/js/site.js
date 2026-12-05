@@ -519,6 +519,11 @@
     const store = document.querySelector("a.store[href*=\"apps.apple.com\"]");
     if (app && store && /iPhone|iPod/.test(navigator.userAgent)) app.href = store.href;
     if (store && /iPhone|iPod/.test(navigator.userAgent)) document.querySelectorAll("[data-app-link]").forEach((x) => { x.href = store.href; });
+    const play = document.querySelector("a.store[href*=\"play.google.com\"]");
+    if (play && /Android/.test(navigator.userAgent)) {
+      if (app) app.href = play.href;
+      document.querySelectorAll("[data-app-link]").forEach((x) => { x.href = play.href; x.querySelector(".getapp__os use")?.setAttribute("href", "#i-play"); });
+    }
     const top = document.querySelector(".hero, .page-hero");
     const end = document.querySelector("#download, .site-footer");
     let pastTop = !top, atEnd = false;

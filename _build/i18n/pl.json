@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Finrival | Wyłap ruch, porównaj to, co ważne",
-    "description": "Największe ruchy rynku, porównania obok siebie, wiadomości, lista obserwowanych i asystent AI w jednej aplikacji mobilnej, już na iPhone'a, wkrótce na Androida",
+    "description": "Największe ruchy rynku, porównania obok siebie, wiadomości, lista obserwowanych i asystent AI w jednej aplikacji mobilnej na iPhone'a i Androida",
     "ogDescription": "Największe ruchy rynku, porównania obok siebie, wiadomości i asystent AI w jednej aplikacji mobilnej",
     "ogImageAlt": "Finrival, wyłap ruch i porównaj to, co ważne, na ekranie Rynek w aplikacji"
   },
@@ -26,10 +26,11 @@
   "store": {
     "appleSmall": "Pobierz z",
     "appleBig": "App Store",
-    "googleSmall": "Wkrótce w"
+    "googleSmall": "Pobierz z",
+    "googleBig": "Google Play"
   },
   "hero": {
-    "badge": "Teraz na iPhonie i w sieci",
+    "badge": "Teraz na iPhonie, Androidzie i w sieci",
     "line1": "Wyłap ruch",
     "line2": "Porównaj to, co ważne",
     "lead": "Rynki, porównania i odpowiedzi AI w jednym miejscu"
@@ -131,7 +132,7 @@
   },
   "cta": {
     "title": "Twoje rynki w centrum uwagi",
-    "lead": "Otwórz darmowy Web Terminal na laptopie lub komputerze albo pobierz aplikację z App Store. Google Play już wkrótce"
+    "lead": "Otwórz darmowy Web Terminal na laptopie lub komputerze albo pobierz aplikację z App Store lub Google Play"
   },
   "footer": {
     "tagline": "Analiza rynku, porównania i AI w jednej aplikacji mobilnej",
@@ -511,8 +512,9 @@
     "iosBody": "Pełna aplikacja z alertami, treningiem Rival i listą obserwowanych w kieszeni",
     "iosCta": "Pobierz z App Store",
     "androidTag": "Android",
-    "androidTitle": "Już wkrótce",
-    "androidBody": "Trwają testy, wkrótce w Google Play. Do tego czasu korzystaj z Web Terminala na laptopie lub komputerze"
+    "androidTitle": "Pełna aplikacja",
+    "androidBody": "Ta sama aplikacja z alertami, treningiem Rival i listą obserwowanych, teraz w Google Play",
+    "androidCta": "Pobierz z Google Play"
   },
   "pulse": {
     "dots": "Każda kropka to spółka · dotknij, aby ją zobaczyć",
@@ -559,7 +561,7 @@
     "title": "Web Terminal jest dla laptopów i komputerów",
     "body": "Na telefonie pobierz darmową aplikację Finrival: rynki, porównania i odpowiedzi AI w drodze",
     "ios": "Pobierz z App Store",
-    "play": "Google Play · wkrótce",
+    "play": "Pobierz z Google Play",
     "close": "Zamknij"
   },
   "terminalLoading": {

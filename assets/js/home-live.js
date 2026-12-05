@@ -409,6 +409,8 @@
   /* ---------- Get the app: straight to the App Store on iPhone ---------- */
   const store = document.querySelector("a.store[href*=\"apps.apple.com\"]");
   if (store && /iPhone|iPod/.test(navigator.userAgent)) document.querySelectorAll("[data-app-link]").forEach((a) => { a.href = store.href; });
+  const playStore = document.querySelector("a.store[href*=\"play.google.com\"]");
+  if (playStore && /Android/.test(navigator.userAgent)) document.querySelectorAll("[data-app-link]").forEach((a) => { a.href = playStore.href; a.querySelector(".getapp__os use")?.setAttribute("href", "#i-play"); });
 
   /* ---------- 3. Ask Finrival AI ---------- */
   const ask = document.querySelector("[data-ask]");

@@ -1177,5 +1177,6 @@ a.anywhere__card:hover .anywhere__go .ic {
 .phonegate__body { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: #a39d93; }
 .phonegate__ios { display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; margin-top: 22px; border-radius: 14px; background: #c8a96b; color: #17120a; font-weight: 600; font-size: 16px; text-decoration: none; }
 .phonegate__ios svg, .phonegate__play svg { width: 18px; height: 18px; fill: currentColor; }
-.phonegate__play { display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; margin-top: 10px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.1); color: #8e887e; font-size: 14px; }
+.phonegate__play { display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; margin-top: 10px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.16); color: #ece7df; font-weight: 600; font-size: 16px; text-decoration: none; }
+.phonegate__play svg { fill: initial; }
 html.phonegate-open { overflow: hidden; }

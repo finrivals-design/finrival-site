@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Finrival | Hareketi yakala, önemli olanı karşılaştır",
-    "description": "Piyasanın öne çıkanları, yan yana karşılaştırma, haberler, takip listesi ve yapay zeka asistanı tek mobil uygulamada, şimdi iPhone'da, yakında Android'de",
+    "description": "Piyasanın öne çıkanları, yan yana karşılaştırma, haberler, takip listesi ve yapay zeka asistanı tek mobil uygulamada, iPhone ve Android'de",
     "ogDescription": "Piyasanın öne çıkanları, yan yana karşılaştırma, haberler ve yapay zeka asistanı tek mobil uygulamada",
     "ogImageAlt": "Finrival, hareketi yakala ve önemli olanı karşılaştır, uygulamanın Piyasa ekranıyla"
   },
@@ -26,10 +26,11 @@
   "store": {
     "appleSmall": "App Store'dan",
     "appleBig": "İndirin",
-    "googleSmall": "Çok yakında"
+    "googleSmall": "Google Play'den",
+    "googleBig": "İndirin"
   },
   "hero": {
-    "badge": "Şimdi iPhone’da ve web’de",
+    "badge": "Şimdi iPhone’da, Android’de ve web’de",
     "line1": "Hareketi yakala",
     "line2": "Önemli olanı karşılaştır",
     "lead": "Piyasalar, karşılaştırmalar ve yapay zeka yanıtları tek yerde"
@@ -131,7 +132,7 @@
   },
   "cta": {
     "title": "Piyasalar artık odağında",
-    "lead": "Ücretsiz Web Terminal’i dizüstü ya da masaüstü bilgisayarında aç veya uygulamayı App Store’dan indir. Google Play çok yakında"
+    "lead": "Ücretsiz Web Terminal’i dizüstü ya da masaüstü bilgisayarında aç veya uygulamayı App Store’dan ya da Google Play’den indir"
   },
   "footer": {
     "tagline": "Piyasa araştırması, karşılaştırma ve yapay zeka tek mobil uygulamada",
@@ -511,8 +512,9 @@
     "iosBody": "Bildirimler, Rival pratiği ve izleme listenle uygulamanın tamamı cebinde",
     "iosCta": "App Store’dan indir",
     "androidTag": "Android",
-    "androidTitle": "Yakında geliyor",
-    "androidBody": "Şu an test aşamasında, yakında Google Play’de. O zamana kadar Web Terminal’i bilgisayarında kullan"
+    "androidTitle": "Uygulamanın tamamı",
+    "androidBody": "Bildirimler, Rival pratiği ve izleme listenle aynı uygulama, şimdi Google Play’de",
+    "androidCta": "Google Play’den indir"
   },
   "pulse": {
     "dots": "Her nokta bir şirket · görmek için birine dokun",
@@ -559,7 +561,7 @@
     "title": "Web Terminal dizüstü ve masaüstü bilgisayarlar için",
     "body": "Telefonunda ücretsiz Finrival uygulamasını indir: piyasalar, karşılaştırmalar ve AI yanıtları her yerde",
     "ios": "App Store’dan indir",
-    "play": "Google Play · çok yakında",
+    "play": "Google Play’den indir",
     "close": "Kapat"
   },
   "terminalLoading": {

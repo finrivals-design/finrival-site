@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Finrival | Find the move, compare what matters",
-    "description": "Market movers, side-by-side comparison, news, watchlists and an AI assistant in one mobile app, now on iPhone and coming soon to Android",
+    "description": "Market movers, side-by-side comparison, news, watchlists and an AI assistant in one mobile app for iPhone and Android",
     "ogDescription": "Market movers, side-by-side comparison, news and an AI assistant in one mobile app",
     "ogImageAlt": "Finrival, find the move and compare what matters, with the app Market screen"
   },
@@ -26,10 +26,11 @@
   "store": {
     "appleSmall": "Download on the",
     "appleBig": "App Store",
-    "googleSmall": "Coming soon on"
+    "googleSmall": "Get it on",
+    "googleBig": "Google Play"
   },
   "hero": {
-    "badge": "Now on iPhone and the web",
+    "badge": "Now on iPhone, Android and the web",
     "line1": "Find the move",
     "line2": "Compare what matters",
     "lead": "Markets, comparisons and AI answers in one place"
@@ -131,7 +132,7 @@
   },
   "cta": {
     "title": "Your markets, in focus",
-    "lead": "Open the free Web Terminal on your laptop or PC, or get the app on the App Store. Google Play is coming soon"
+    "lead": "Open the free Web Terminal on your laptop or PC, or get the app on the App Store or Google Play"
   },
   "footer": {
     "tagline": "Market research, comparison and AI in one mobile app",
@@ -575,8 +576,9 @@
     "iosBody": "The full app with alerts, Rival practice and your watchlist in your pocket",
     "iosCta": "Get it on the App Store",
     "androidTag": "Android",
-    "androidTitle": "Coming soon",
-    "androidBody": "In testing now and coming soon to Google Play. Until then, use the Web Terminal on a laptop or PC"
+    "androidTitle": "The full app",
+    "androidBody": "The same app with alerts, Rival practice and your watchlist, now on Google Play",
+    "androidCta": "Get it on Google Play"
   },
   "pulse": {
     "dots": "Each dot is a company · tap one to see it",
@@ -623,7 +625,7 @@
     "title": "The Web Terminal is for laptops and PCs",
     "body": "On your phone, get the free Finrival app: markets, comparisons and AI answers on the go",
     "ios": "Download on the App Store",
-    "play": "Google Play · coming soon",
+    "play": "Get it on Google Play",
     "close": "Close"
   },
   "terminalLoading": {

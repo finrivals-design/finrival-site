@@ -25,6 +25,8 @@ const root = join(here, "..");
 const SITE = "https://finrival.com";
 // App Store Connect campaign link "website": downloads from the site show up under Analytics > Campaigns
 const APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6802657842?pt=129327647&ct=website&mt=8";
+// Google Play listing; the referrer shows website installs under Play Console > Acquisition
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.finrival.app&referrer=utm_source%3Dfinrival.com%26utm_medium%3Dwebsite";
 
 const LANGS = {
   en: { prefix: "", locale: "en_US", code: "EN", name: "English" },
@@ -120,6 +122,7 @@ function render(template, lang, dict, page, content = "") {
     ].join("\n"),
     // App Store listing; this address opens the App Store app on iPhone in the visitor's own storefront
     appStore: APP_STORE_URL,
+    playStore: PLAY_URL,
     // "Get the app" scrolls to the page's own download section, or to the one on the home page
     download: template.includes('id="download"') ? "#download" : urlFor(lang, "/") + "#download",
     langMenu: langLinks(switchPath, lang, "")
